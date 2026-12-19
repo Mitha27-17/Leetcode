@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Mitha27-17/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Mitha27-17/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Mitha27-17/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mitha27-17/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Mitha27-17/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Mitha27-17/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Mitha27-17/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Mitha27-17/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Mitha27-17/Leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Mitha27-17/Leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mitha27-17/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3316-find-maximum-removals-from-source-string](https://github.com/Mitha27-17/Leetcode/tree/master/3316-find-maximum-removals-from-source-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Mitha27-17/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Backtracking
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mitha27-17/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3316-find-maximum-removals-from-source-string](https://github.com/Mitha27-17/Leetcode/tree/master/3316-find-maximum-removals-from-source-string) |
 ## Union-Find
 |  |
